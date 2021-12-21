@@ -30,7 +30,7 @@ allprojects {
 在项目module目录下的build.gradle 文件中添加SDK内容依赖
 
 ```
-！！！！！这里需要添加！！！！
+implementation "com.github.bayescom:EasyAds-Android:1.0"
 ```
 
 **方式二**：
