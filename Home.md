@@ -139,15 +139,15 @@ easySplash.show();
 
 * [插屏广告：EasyAdInterstitial](插屏广告)
 
-* [横幅广告：EasyAdBanner](横幅广告)
+* [横幅广告：EasyAdBanner](3.3 横幅广告)
 
-* [原生模板、信息流广告：EasyAdNativeExpress](原生模板、信息流广告)
+* [原生模板、信息流广告：EasyAdNativeExpress](3.4 原生模板、信息流广告)
 
-* [激励视频广告：EasyAdRewardVideo](激励视频广告)
+* [激励视频广告：EasyAdRewardVideo](3.6 激励视频广告)
 
-* [全屏视频广告：EasyAdFullScreenVideo](全屏视频广告)
+* [全屏视频广告：EasyAdFullScreenVideo](3.6 全屏视频广告)
 
-* [DRAW视频信息流广告：EasyAdDraw](DRAW视频信息流广告)
+* [DRAW视频信息流广告：EasyAdDraw](3.7 DRAW视频信息流广告)
 
 ## 3. 进阶设置
 
