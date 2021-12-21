@@ -30,6 +30,7 @@ allprojects {
 在项目module目录下的build.gradle 文件中添加SDK内容依赖
 
 ```
+    dependencies {
         //EasyAds sdk（必须）
         implementation "com.github.bayescom:EasyAds-Android:1.0"
         //穿山甲广告SDK（推荐）
@@ -40,6 +41,7 @@ allprojects {
         implementation(name: "kssdk-ad_3318", ext: "aar")
         //百度广告SDK（可选）
         implementation(name: "Baidu_MobAds_SDK_918", ext: "aar")
+    }
 ```
 
 **方式二**：
