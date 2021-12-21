@@ -171,6 +171,6 @@ QQ群：
 
 QQ群二维码：
 
-![image](./docs/image/easyads_qq.png)
+![image]()
 
 邮件技术支持：<easyads@bayescom.com>
