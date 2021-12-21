@@ -1,5 +1,5 @@
 ### 开发者文档
-[1. EasyAds-Android 快速指引](Home)
++ [1. EasyAds-Android 快速指引](Home)
 
 * [[2. SDK分发策略配置JSON]]
 
